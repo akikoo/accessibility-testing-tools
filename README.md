@@ -32,6 +32,7 @@ See also the accessibility section of my [frontend-dev-bookmarks](https://github
 * Siteimprove Accessibility Checker for Chrome: https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc/
 * TRAY Readability tool: https://chrome.google.com/webstore/detail/tray-readability-tool/eccbjfaplogblgjpopbihpgfgmlgjamf
 * Funkify - disability simulator: http://www.funkify.org/
+* Client Audit - automated accessibility and SEO checks marked on a screenshot, with a PDF report (free checks, paid report branding): https://chromewebstore.google.com/detail/mikhlimleclkdgpnniphciiofbfmphna
 
 ## Browser extensions (Firefox)
 
