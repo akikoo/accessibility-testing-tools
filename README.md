@@ -46,21 +46,21 @@ You can view a dump of the accessibility tree in Chrome by typing `chrome://acce
 
 ## Online tools
 
-* Tenon: https://tenon.io/
+* Easykerb, checks up to 5 pages for free and shows problems on screenshots: https://easykerb.com/
 * HTML_CodeSniffer: http://www.squizlabs.com/general/html-codesniffer
 * AccessLint: http://www.accesslint.com/
 * RatedWithAI: https://ratedwithai.com/ - AI-powered accessibility scanner with detailed issue explanations and fix guidance
 
 ## Color Contrast Checkers
 
-* Contrast Ratio: http://leaverou.github.io/contrast-ratio/
+* Contrast Ratio: https://www.siegemedia.com/contrast-ratio
 * Color Contrast Checker: http://webaim.org/resources/contrastchecker/
 * Color Safe: http://colorsafe.co/
 
 ## Automated Accessibility Testing
 
 * aXe, accessibility engine for automated Web UI testing: https://github.com/dequelabs/axe-core
-* tota11y, an accessibility visualization toolkit: http://khan.github.io/tota11y/
+* tota11y, an accessibility visualization toolkit: https://jdan.github.io/tota11y/
 * Pa11y: http://pa11y.org/
 * accessibilityjs - accessibility error scanner: https://github.com/github/accessibilityjs
 
