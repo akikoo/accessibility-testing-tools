@@ -48,6 +48,7 @@ You can view a dump of the accessibility tree in Chrome by typing `chrome://acce
 
 * Tenon: https://tenon.io/
 * HTML_CodeSniffer: http://www.squizlabs.com/general/html-codesniffer
+* SpokesX Caption & SRT/VTT Pacing Checker: https://www.spokesx.com/tools/short-form-video-caption-pacing-checker - Free browser-based WebVTT/SRT caption readability validator checking CPL overflow, CPS reading speed, 0.8s-4.5s cue duration bounds, mobile UI safe-zone width, and numeric/disclosure tokens without upload or signup
 * AccessLint: http://www.accesslint.com/
 * RatedWithAI: https://ratedwithai.com/ - AI-powered accessibility scanner with detailed issue explanations and fix guidance
 
