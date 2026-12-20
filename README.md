@@ -56,6 +56,7 @@ You can view a dump of the accessibility tree in Chrome by typing `chrome://acce
 * Contrast Ratio: http://leaverou.github.io/contrast-ratio/
 * Color Contrast Checker: http://webaim.org/resources/contrastchecker/
 * Color Safe: http://colorsafe.co/
+* Gearside Color Contrast Checker (WCAG 2.2 and APCA, suggests passing shades): https://gearside.com/tools/color-contrast/
 
 ## Automated Accessibility Testing
 
