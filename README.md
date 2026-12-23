@@ -50,6 +50,7 @@ You can view a dump of the accessibility tree in Chrome by typing `chrome://acce
 * HTML_CodeSniffer: http://www.squizlabs.com/general/html-codesniffer
 * AccessLint: http://www.accesslint.com/
 * RatedWithAI: https://ratedwithai.com/ - AI-powered accessibility scanner with detailed issue explanations and fix guidance
+* Site Access Check: https://siteaccesscheck.com/en?ref=gh-akikoo-att - Free, no-account axe-core scan of one public page in a real browser, listing failed WCAG 2.2 rules by severity with affected element counts (paid full report and weekly monitoring optional)
 
 ## Color Contrast Checkers
 
