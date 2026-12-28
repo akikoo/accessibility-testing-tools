@@ -56,6 +56,7 @@ You can view a dump of the accessibility tree in Chrome by typing `chrome://acce
 * Contrast Ratio: http://leaverou.github.io/contrast-ratio/
 * Color Contrast Checker: http://webaim.org/resources/contrastchecker/
 * Color Safe: http://colorsafe.co/
+* Pik: https://actnow.dev/pik - Mac menu bar color picker that shows the contrast ratio and WCAG level of two colors picked anywhere on screen, native apps included (paid, 15-day trial)
 
 ## Automated Accessibility Testing
 
