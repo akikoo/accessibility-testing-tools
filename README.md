@@ -50,6 +50,7 @@ You can view a dump of the accessibility tree in Chrome by typing `chrome://acce
 * HTML_CodeSniffer: http://www.squizlabs.com/general/html-codesniffer
 * AccessLint: http://www.accesslint.com/
 * RatedWithAI: https://ratedwithai.com/ - AI-powered accessibility scanner with detailed issue explanations and fix guidance
+* PDFUAFix: https://pdfuafix.com/pdf-accessibility-checker-mac/ - Free no-login online veraPDF 1.28.2 checker for PDF/UA-1 (ISO 14289-1); uploaded PDFs process in server memory and clear on download or after 30 minutes, with optional one-time page packs ($4.99 to $24.99) for deterministic patching of tagged Word and InDesign PDFs.
 
 ## Color Contrast Checkers
 
